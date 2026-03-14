@@ -1,0 +1,274 @@
+- case_id=softmax_0001 | scenario=llm_infer | input_shape=(1, 8, 64, 64) | dim=-2 | dtype=float16 | approx_bytes=65536 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0002 | scenario=llm_infer | input_shape=(1, 8, 128, 128) | dim=-1 | dtype=bfloat16 | approx_bytes=262144 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0003 | scenario=llm_infer | input_shape=(1, 8, 256, 256) | dim=-1 | dtype=float32 | approx_bytes=2097152 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0004 | scenario=llm_infer | input_shape=(1, 8, 512, 512) | dim=-1 | dtype=bfloat16 | approx_bytes=4194304 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0005 | scenario=llm_infer | input_shape=(1, 8, 1024, 1024) | dim=-1 | dtype=float16 | approx_bytes=16777216 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0006 | scenario=llm_infer | input_shape=(1, 16, 64, 64) | dim=-1 | dtype=float32 | approx_bytes=262144 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0007 | scenario=llm_infer | input_shape=(1, 16, 128, 128) | dim=-1 | dtype=float16 | approx_bytes=524288 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0008 | scenario=llm_infer | input_shape=(1, 16, 256, 256) | dim=-2 | dtype=bfloat16 | approx_bytes=2097152 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0009 | scenario=llm_infer | input_shape=(1, 16, 512, 512) | dim=-1 | dtype=float16 | approx_bytes=8388608 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0010 | scenario=llm_infer | input_shape=(1, 16, 1024, 1024) | dim=-1 | dtype=bfloat16 | approx_bytes=33554432 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0011 | scenario=llm_infer | input_shape=(1, 32, 64, 64) | dim=-1 | dtype=bfloat16 | approx_bytes=262144 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0012 | scenario=llm_infer | input_shape=(1, 32, 128, 128) | dim=-1 | dtype=float32 | approx_bytes=2097152 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0013 | scenario=llm_infer | input_shape=(1, 32, 256, 256) | dim=-1 | dtype=float16 | approx_bytes=4194304 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0014 | scenario=llm_infer | input_shape=(1, 32, 512, 512) | dim=-1 | dtype=bfloat16 | approx_bytes=16777216 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0015 | scenario=llm_infer | input_shape=(1, 32, 1024, 1024) | dim=-2 | dtype=float16 | approx_bytes=67108864 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0016 | scenario=llm_infer | input_shape=(2, 8, 64, 64) | dim=-1 | dtype=float16 | approx_bytes=131072 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0017 | scenario=llm_infer | input_shape=(2, 8, 128, 128) | dim=-1 | dtype=bfloat16 | approx_bytes=524288 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0018 | scenario=llm_infer | input_shape=(2, 8, 256, 256) | dim=-1 | dtype=float32 | approx_bytes=4194304 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0019 | scenario=llm_infer | input_shape=(2, 8, 512, 512) | dim=-1 | dtype=float16 | approx_bytes=8388608 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0020 | scenario=llm_infer | input_shape=(2, 8, 1024, 1024) | dim=-1 | dtype=bfloat16 | approx_bytes=33554432 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0021 | scenario=llm_infer | input_shape=(2, 16, 64, 64) | dim=-1 | dtype=float32 | approx_bytes=524288 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0022 | scenario=llm_infer | input_shape=(2, 16, 128, 128) | dim=-2 | dtype=float16 | approx_bytes=1048576 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0023 | scenario=llm_infer | input_shape=(2, 16, 256, 256) | dim=-1 | dtype=bfloat16 | approx_bytes=4194304 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0024 | scenario=llm_infer | input_shape=(2, 16, 512, 512) | dim=-1 | dtype=bfloat16 | approx_bytes=16777216 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0025 | scenario=llm_infer | input_shape=(2, 16, 1024, 1024) | dim=-1 | dtype=float16 | approx_bytes=67108864 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0026 | scenario=llm_infer | input_shape=(2, 32, 64, 64) | dim=-1 | dtype=bfloat16 | approx_bytes=524288 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0027 | scenario=llm_infer | input_shape=(2, 32, 128, 128) | dim=-1 | dtype=float32 | approx_bytes=4194304 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0028 | scenario=llm_infer | input_shape=(2, 32, 256, 256) | dim=-1 | dtype=float16 | approx_bytes=8388608 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0029 | scenario=llm_infer | input_shape=(2, 32, 512, 512) | dim=-2 | dtype=float16 | approx_bytes=33554432 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0030 | scenario=llm_infer | input_shape=(2, 32, 1024, 1024) | dim=-1 | dtype=bfloat16 | approx_bytes=134217728 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0031 | scenario=llm_infer | input_shape=(4, 8, 64, 64) | dim=-1 | dtype=float16 | approx_bytes=262144 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0032 | scenario=llm_infer | input_shape=(4, 8, 128, 128) | dim=-1 | dtype=bfloat16 | approx_bytes=1048576 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0033 | scenario=llm_infer | input_shape=(4, 8, 256, 256) | dim=-1 | dtype=float32 | approx_bytes=8388608 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0034 | scenario=llm_infer | input_shape=(4, 8, 512, 512) | dim=-1 | dtype=bfloat16 | approx_bytes=16777216 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0035 | scenario=llm_infer | input_shape=(4, 8, 1024, 1024) | dim=-1 | dtype=float16 | approx_bytes=67108864 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0036 | scenario=llm_infer | input_shape=(4, 16, 64, 64) | dim=-2 | dtype=float32 | approx_bytes=1048576 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0037 | scenario=llm_infer | input_shape=(4, 16, 128, 128) | dim=-1 | dtype=float16 | approx_bytes=2097152 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0038 | scenario=llm_infer | input_shape=(4, 16, 256, 256) | dim=-1 | dtype=bfloat16 | approx_bytes=8388608 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0039 | scenario=llm_infer | input_shape=(4, 16, 512, 512) | dim=-1 | dtype=float16 | approx_bytes=33554432 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0040 | scenario=llm_infer | input_shape=(4, 16, 1024, 1024) | dim=-1 | dtype=bfloat16 | approx_bytes=134217728 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0041 | scenario=llm_infer | input_shape=(4, 32, 64, 64) | dim=-1 | dtype=bfloat16 | approx_bytes=1048576 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0042 | scenario=llm_infer | input_shape=(4, 32, 128, 128) | dim=-1 | dtype=float32 | approx_bytes=8388608 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0043 | scenario=llm_infer | input_shape=(4, 32, 256, 256) | dim=-2 | dtype=float16 | approx_bytes=16777216 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0044 | scenario=llm_infer | input_shape=(4, 32, 512, 512) | dim=-1 | dtype=bfloat16 | approx_bytes=67108864 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0045 | scenario=llm_infer | input_shape=(4, 32, 1024, 1024) | dim=-1 | dtype=float16 | approx_bytes=268435456 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0046 | scenario=llm_infer | input_shape=(8, 8, 64, 64) | dim=-1 | dtype=float16 | approx_bytes=524288 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0047 | scenario=llm_infer | input_shape=(8, 8, 128, 128) | dim=-1 | dtype=bfloat16 | approx_bytes=2097152 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0048 | scenario=llm_infer | input_shape=(8, 8, 256, 256) | dim=-1 | dtype=float32 | approx_bytes=16777216 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0049 | scenario=llm_infer | input_shape=(8, 8, 512, 512) | dim=-1 | dtype=float16 | approx_bytes=33554432 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0050 | scenario=llm_infer | input_shape=(8, 8, 1024, 1024) | dim=-2 | dtype=bfloat16 | approx_bytes=134217728 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0051 | scenario=llm_infer | input_shape=(8, 16, 64, 64) | dim=-1 | dtype=float32 | approx_bytes=2097152 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0052 | scenario=llm_infer | input_shape=(8, 16, 128, 128) | dim=-1 | dtype=float16 | approx_bytes=4194304 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0053 | scenario=llm_infer | input_shape=(8, 16, 256, 256) | dim=-1 | dtype=bfloat16 | approx_bytes=16777216 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0054 | scenario=llm_infer | input_shape=(8, 16, 512, 512) | dim=-1 | dtype=bfloat16 | approx_bytes=67108864 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0055 | scenario=llm_infer | input_shape=(8, 16, 1024, 1024) | dim=-1 | dtype=float16 | approx_bytes=268435456 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0056 | scenario=llm_infer | input_shape=(8, 32, 64, 64) | dim=-1 | dtype=bfloat16 | approx_bytes=2097152 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0057 | scenario=llm_infer | input_shape=(8, 32, 128, 128) | dim=-2 | dtype=float32 | approx_bytes=16777216 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0058 | scenario=llm_infer | input_shape=(8, 32, 256, 256) | dim=-1 | dtype=float16 | approx_bytes=33554432 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0059 | scenario=llm_infer | input_shape=(8, 32, 512, 512) | dim=-1 | dtype=float16 | approx_bytes=134217728 | tags=attention,llm_infer,pow2,prefill
+- case_id=softmax_0060 | scenario=llm_infer | input_shape=(8, 32, 1024, 1024) | dim=-1 | dtype=bfloat16 | approx_bytes=536870912 | tags=attention,llm_infer,model_common,pow2,prefill
+- case_id=softmax_0061 | scenario=llm_train | input_shape=(1, 128, 32000) | dim=-1 | dtype=float16 | approx_bytes=8192000 | tags=hundred_multiple,llm_train,logits,pow2,thousand_multiple,training
+- case_id=softmax_0062 | scenario=llm_train | input_shape=(1, 128, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=12865792 | tags=llm_train,logits,odd,pow2,training
+- case_id=softmax_0063 | scenario=llm_train | input_shape=(1, 512, 32000) | dim=-1 | dtype=float16 | approx_bytes=32768000 | tags=hundred_multiple,llm_train,logits,pow2,thousand_multiple,training
+- case_id=softmax_0064 | scenario=llm_train | input_shape=(1, 512, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=51463168 | tags=llm_train,logits,odd,pow2,training
+- case_id=softmax_0065 | scenario=llm_train | input_shape=(1, 2048, 32000) | dim=-1 | dtype=float16 | approx_bytes=131072000 | tags=hundred_multiple,llm_train,logits,model_common,pow2,thousand_multiple,training
+- case_id=softmax_0066 | scenario=llm_train | input_shape=(1, 2048, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=205852672 | tags=llm_train,logits,model_common,odd,pow2,training
+- case_id=softmax_0067 | scenario=llm_train | input_shape=(1, 4095, 32000) | dim=-1 | dtype=float16 | approx_bytes=262080000 | tags=hundred_multiple,llm_train,logits,odd,thousand_multiple,training
+- case_id=softmax_0068 | scenario=llm_train | input_shape=(1, 4095, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=411604830 | tags=llm_train,logits,odd,training
+- case_id=softmax_0069 | scenario=llm_train | input_shape=(1, 8192, 32000) | dim=-1 | dtype=float16 | approx_bytes=524288000 | tags=hundred_multiple,llm_train,logits,model_common,pow2,thousand_multiple,training
+- case_id=softmax_0070 | scenario=llm_train | input_shape=(1, 8192, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=823410688 | tags=llm_train,logits,model_common,odd,pow2,training
+- case_id=softmax_0071 | scenario=llm_train | input_shape=(2, 128, 32000) | dim=-1 | dtype=float16 | approx_bytes=16384000 | tags=hundred_multiple,llm_train,logits,pow2,thousand_multiple,training
+- case_id=softmax_0072 | scenario=llm_train | input_shape=(2, 128, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=25731584 | tags=llm_train,logits,odd,pow2,training
+- case_id=softmax_0073 | scenario=llm_train | input_shape=(2, 512, 32000) | dim=-1 | dtype=float16 | approx_bytes=65536000 | tags=hundred_multiple,llm_train,logits,pow2,thousand_multiple,training
+- case_id=softmax_0074 | scenario=llm_train | input_shape=(2, 512, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=102926336 | tags=llm_train,logits,odd,pow2,training
+- case_id=softmax_0075 | scenario=llm_train | input_shape=(2, 2048, 32000) | dim=-1 | dtype=float16 | approx_bytes=262144000 | tags=hundred_multiple,llm_train,logits,model_common,pow2,thousand_multiple,training
+- case_id=softmax_0076 | scenario=llm_train | input_shape=(2, 2048, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=411705344 | tags=llm_train,logits,model_common,odd,pow2,training
+- case_id=softmax_0077 | scenario=llm_train | input_shape=(2, 4095, 32000) | dim=-1 | dtype=float16 | approx_bytes=524160000 | tags=hundred_multiple,llm_train,logits,odd,pow2,thousand_multiple,training
+- case_id=softmax_0078 | scenario=llm_train | input_shape=(2, 4095, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=823209660 | tags=llm_train,logits,odd,pow2,training
+- case_id=softmax_0079 | scenario=llm_train | input_shape=(2, 8192, 32000) | dim=-1 | dtype=float16 | approx_bytes=1048576000 | tags=hundred_multiple,llm_train,logits,model_common,pow2,thousand_multiple,training
+- case_id=softmax_0080 | scenario=llm_train | input_shape=(2, 8192, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=1646821376 | tags=llm_train,logits,model_common,odd,pow2,training
+- case_id=softmax_0081 | scenario=llm_train | input_shape=(4, 128, 32000) | dim=-1 | dtype=float16 | approx_bytes=32768000 | tags=hundred_multiple,llm_train,logits,pow2,thousand_multiple,training
+- case_id=softmax_0082 | scenario=llm_train | input_shape=(4, 128, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=51463168 | tags=llm_train,logits,odd,pow2,training
+- case_id=softmax_0083 | scenario=llm_train | input_shape=(4, 512, 32000) | dim=-1 | dtype=float16 | approx_bytes=131072000 | tags=hundred_multiple,llm_train,logits,pow2,thousand_multiple,training
+- case_id=softmax_0084 | scenario=llm_train | input_shape=(4, 512, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=205852672 | tags=llm_train,logits,odd,pow2,training
+- case_id=softmax_0085 | scenario=llm_train | input_shape=(4, 2048, 32000) | dim=-1 | dtype=float16 | approx_bytes=524288000 | tags=hundred_multiple,llm_train,logits,model_common,pow2,thousand_multiple,training
+- case_id=softmax_0086 | scenario=llm_train | input_shape=(4, 2048, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=823410688 | tags=llm_train,logits,model_common,odd,pow2,training
+- case_id=softmax_0087 | scenario=llm_train | input_shape=(4, 4095, 32000) | dim=-1 | dtype=float16 | approx_bytes=1048320000 | tags=hundred_multiple,llm_train,logits,odd,pow2,thousand_multiple,training
+- case_id=softmax_0088 | scenario=llm_train | input_shape=(4, 4095, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=1646419320 | tags=llm_train,logits,odd,pow2,training
+- case_id=softmax_0089 | scenario=llm_train | input_shape=(4, 8192, 32000) | dim=-1 | dtype=float16 | approx_bytes=2097152000 | tags=hundred_multiple,llm_train,logits,model_common,pow2,thousand_multiple,training
+- case_id=softmax_0090 | scenario=llm_train | input_shape=(4, 8192, 50257) | dim=-1 | dtype=bfloat16 | approx_bytes=3293642752 | tags=llm_train,logits,model_common,odd,pow2,training
+- case_id=softmax_0091 | scenario=cnn | input_shape=(1, 64, 56, 56) | dim=1 | dtype=float16 | approx_bytes=401408 | tags=cnn,heatmap,model_common,pow2,vision
+- case_id=softmax_0092 | scenario=cnn | input_shape=(1, 64, 56, 56) | dim=2 | dtype=bfloat16 | approx_bytes=401408 | tags=cnn,heatmap,model_common,pow2,vision
+- case_id=softmax_0093 | scenario=cnn | input_shape=(1, 64, 56, 56) | dim=3 | dtype=float32 | approx_bytes=802816 | tags=cnn,heatmap,model_common,pow2,vision
+- case_id=softmax_0094 | scenario=cnn | input_shape=(8, 128, 28, 28) | dim=1 | dtype=float16 | approx_bytes=1605632 | tags=cnn,heatmap,pow2,vision
+- case_id=softmax_0095 | scenario=cnn | input_shape=(8, 128, 28, 28) | dim=2 | dtype=bfloat16 | approx_bytes=1605632 | tags=cnn,heatmap,pow2,vision
+- case_id=softmax_0096 | scenario=cnn | input_shape=(8, 128, 28, 28) | dim=3 | dtype=float32 | approx_bytes=3211264 | tags=cnn,heatmap,pow2,vision
+- case_id=softmax_0097 | scenario=cnn | input_shape=(16, 256, 14, 14) | dim=1 | dtype=float16 | approx_bytes=1605632 | tags=cnn,heatmap,model_common,pow2,vision
+- case_id=softmax_0098 | scenario=cnn | input_shape=(16, 256, 14, 14) | dim=2 | dtype=bfloat16 | approx_bytes=1605632 | tags=cnn,heatmap,model_common,pow2,vision
+- case_id=softmax_0099 | scenario=cnn | input_shape=(16, 256, 14, 14) | dim=3 | dtype=float32 | approx_bytes=3211264 | tags=cnn,heatmap,model_common,pow2,vision
+- case_id=softmax_0100 | scenario=cnn | input_shape=(32, 512, 7, 7) | dim=1 | dtype=float16 | approx_bytes=1605632 | tags=cnn,heatmap,odd,pow2,vision
+- case_id=softmax_0101 | scenario=cnn | input_shape=(32, 512, 7, 7) | dim=2 | dtype=bfloat16 | approx_bytes=1605632 | tags=cnn,heatmap,odd,pow2,vision
+- case_id=softmax_0102 | scenario=cnn | input_shape=(32, 512, 7, 7) | dim=3 | dtype=float32 | approx_bytes=3211264 | tags=cnn,heatmap,odd,pow2,vision
+- case_id=softmax_0103 | scenario=cnn | input_shape=(4, 96, 112, 112) | dim=1 | dtype=float16 | approx_bytes=9633792 | tags=cnn,heatmap,pow2,vision
+- case_id=softmax_0104 | scenario=cnn | input_shape=(4, 96, 112, 112) | dim=2 | dtype=bfloat16 | approx_bytes=9633792 | tags=cnn,heatmap,pow2,vision
+- case_id=softmax_0105 | scenario=cnn | input_shape=(4, 96, 112, 112) | dim=3 | dtype=float32 | approx_bytes=19267584 | tags=cnn,heatmap,pow2,vision
+- case_id=softmax_0106 | scenario=cnn | input_shape=(2, 1000, 7, 7) | dim=1 | dtype=float16 | approx_bytes=196000 | tags=cnn,heatmap,hundred_multiple,odd,pow2,thousand_multiple,vision
+- case_id=softmax_0107 | scenario=cnn | input_shape=(2, 1000, 7, 7) | dim=2 | dtype=bfloat16 | approx_bytes=196000 | tags=cnn,heatmap,hundred_multiple,odd,pow2,thousand_multiple,vision
+- case_id=softmax_0108 | scenario=cnn | input_shape=(2, 1000, 7, 7) | dim=3 | dtype=float32 | approx_bytes=392000 | tags=cnn,heatmap,hundred_multiple,odd,pow2,thousand_multiple,vision
+- case_id=softmax_0109 | scenario=cnn | input_shape=(8, 21, 512, 512) | dim=1 | dtype=float16 | approx_bytes=88080384 | tags=cnn,heatmap,odd,pow2,vision
+- case_id=softmax_0110 | scenario=cnn | input_shape=(8, 21, 512, 512) | dim=2 | dtype=bfloat16 | approx_bytes=88080384 | tags=cnn,heatmap,odd,pow2,vision
+- case_id=softmax_0111 | scenario=cnn | input_shape=(8, 21, 512, 512) | dim=3 | dtype=float16 | approx_bytes=88080384 | tags=cnn,heatmap,odd,pow2,vision
+- case_id=softmax_0112 | scenario=cnn | input_shape=(16, 80, 300, 300) | dim=1 | dtype=bfloat16 | approx_bytes=230400000 | tags=cnn,heatmap,hundred_multiple,model_common,pow2,vision
+- case_id=softmax_0113 | scenario=cnn | input_shape=(16, 80, 300, 300) | dim=2 | dtype=float16 | approx_bytes=230400000 | tags=cnn,heatmap,hundred_multiple,model_common,pow2,vision
+- case_id=softmax_0114 | scenario=cnn | input_shape=(16, 80, 300, 300) | dim=3 | dtype=bfloat16 | approx_bytes=230400000 | tags=cnn,heatmap,hundred_multiple,model_common,pow2,vision
+- case_id=softmax_0115 | scenario=cnn | input_shape=(3, 63, 63, 63) | dim=1 | dtype=float16 | approx_bytes=1500282 | tags=cnn,heatmap,odd,vision
+- case_id=softmax_0116 | scenario=cnn | input_shape=(3, 63, 63, 63) | dim=2 | dtype=bfloat16 | approx_bytes=1500282 | tags=cnn,heatmap,odd,vision
+- case_id=softmax_0117 | scenario=cnn | input_shape=(3, 63, 63, 63) | dim=3 | dtype=float32 | approx_bytes=3000564 | tags=cnn,heatmap,odd,vision
+- case_id=softmax_0118 | scenario=cnn | input_shape=(5, 257, 31, 31) | dim=1 | dtype=float16 | approx_bytes=2469770 | tags=cnn,heatmap,odd,vision
+- case_id=softmax_0119 | scenario=cnn | input_shape=(5, 257, 31, 31) | dim=2 | dtype=bfloat16 | approx_bytes=2469770 | tags=cnn,heatmap,odd,vision
+- case_id=softmax_0120 | scenario=cnn | input_shape=(5, 257, 31, 31) | dim=3 | dtype=float32 | approx_bytes=4939540 | tags=cnn,heatmap,odd,vision
+- case_id=softmax_0121 | scenario=cnn | input_shape=(7, 384, 14, 14) | dim=1 | dtype=float16 | approx_bytes=1053696 | tags=cnn,heatmap,model_common,odd,vision
+- case_id=softmax_0122 | scenario=cnn | input_shape=(7, 384, 14, 14) | dim=2 | dtype=bfloat16 | approx_bytes=1053696 | tags=cnn,heatmap,model_common,odd,vision
+- case_id=softmax_0123 | scenario=cnn | input_shape=(7, 384, 14, 14) | dim=3 | dtype=float32 | approx_bytes=2107392 | tags=cnn,heatmap,model_common,odd,vision
+- case_id=softmax_0124 | scenario=cnn | input_shape=(9, 640, 20, 20) | dim=1 | dtype=float16 | approx_bytes=4608000 | tags=cnn,heatmap,model_common,odd,vision
+- case_id=softmax_0125 | scenario=cnn | input_shape=(9, 640, 20, 20) | dim=2 | dtype=bfloat16 | approx_bytes=4608000 | tags=cnn,heatmap,model_common,odd,vision
+- case_id=softmax_0126 | scenario=cnn | input_shape=(9, 640, 20, 20) | dim=3 | dtype=float32 | approx_bytes=9216000 | tags=cnn,heatmap,model_common,odd,vision
+- case_id=softmax_0127 | scenario=cnn | input_shape=(12, 768, 28, 28) | dim=1 | dtype=float16 | approx_bytes=14450688 | tags=cnn,heatmap,model_common,vision
+- case_id=softmax_0128 | scenario=cnn | input_shape=(12, 768, 28, 28) | dim=2 | dtype=bfloat16 | approx_bytes=14450688 | tags=cnn,heatmap,model_common,vision
+- case_id=softmax_0129 | scenario=cnn | input_shape=(12, 768, 28, 28) | dim=3 | dtype=float32 | approx_bytes=28901376 | tags=cnn,heatmap,model_common,vision
+- case_id=softmax_0130 | scenario=cnn | input_shape=(6, 1536, 7, 7) | dim=1 | dtype=float16 | approx_bytes=903168 | tags=cnn,heatmap,model_common,odd,vision
+- case_id=softmax_0131 | scenario=cnn | input_shape=(6, 1536, 7, 7) | dim=2 | dtype=bfloat16 | approx_bytes=903168 | tags=cnn,heatmap,model_common,odd,vision
+- case_id=softmax_0132 | scenario=cnn | input_shape=(6, 1536, 7, 7) | dim=3 | dtype=float32 | approx_bytes=1806336 | tags=cnn,heatmap,model_common,odd,vision
+- case_id=softmax_0133 | scenario=cnn | input_shape=(10, 1001, 17, 17) | dim=1 | dtype=float16 | approx_bytes=5785780 | tags=cnn,heatmap,odd,vision
+- case_id=softmax_0134 | scenario=cnn | input_shape=(10, 1001, 17, 17) | dim=2 | dtype=bfloat16 | approx_bytes=5785780 | tags=cnn,heatmap,odd,vision
+- case_id=softmax_0135 | scenario=cnn | input_shape=(10, 1001, 17, 17) | dim=3 | dtype=float32 | approx_bytes=11571560 | tags=cnn,heatmap,odd,vision
+- case_id=softmax_0136 | scenario=video | input_shape=(1, 8, 196, 768) | dim=1 | dtype=bfloat16 | approx_bytes=2408448 | tags=model_common,pow2,temporal,video,video_token
+- case_id=softmax_0137 | scenario=video | input_shape=(1, 8, 196, 768) | dim=2 | dtype=float16 | approx_bytes=2408448 | tags=model_common,pow2,temporal,video,video_token
+- case_id=softmax_0138 | scenario=video | input_shape=(2, 16, 256, 512) | dim=1 | dtype=bfloat16 | approx_bytes=8388608 | tags=model_common,pow2,temporal,video,video_token
+- case_id=softmax_0139 | scenario=video | input_shape=(2, 16, 256, 512) | dim=2 | dtype=float16 | approx_bytes=8388608 | tags=model_common,pow2,temporal,video,video_token
+- case_id=softmax_0140 | scenario=video | input_shape=(4, 32, 128, 384) | dim=1 | dtype=bfloat16 | approx_bytes=12582912 | tags=model_common,pow2,temporal,video,video_token
+- case_id=softmax_0141 | scenario=video | input_shape=(4, 32, 128, 384) | dim=2 | dtype=float16 | approx_bytes=12582912 | tags=model_common,pow2,temporal,video,video_token
+- case_id=softmax_0142 | scenario=video | input_shape=(1, 64, 64, 1024) | dim=1 | dtype=bfloat16 | approx_bytes=8388608 | tags=model_common,pow2,temporal,video,video_token
+- case_id=softmax_0143 | scenario=video | input_shape=(1, 64, 64, 1024) | dim=2 | dtype=float16 | approx_bytes=8388608 | tags=model_common,pow2,temporal,video,video_token
+- case_id=softmax_0144 | scenario=video | input_shape=(2, 24, 197, 768) | dim=1 | dtype=bfloat16 | approx_bytes=14524416 | tags=model_common,odd,pow2,temporal,video,video_token
+- case_id=softmax_0145 | scenario=video | input_shape=(2, 24, 197, 768) | dim=2 | dtype=float16 | approx_bytes=14524416 | tags=model_common,odd,pow2,temporal,video,video_token
+- case_id=softmax_0146 | scenario=video | input_shape=(3, 12, 257, 513) | dim=1 | dtype=bfloat16 | approx_bytes=9492552 | tags=odd,temporal,video,video_token
+- case_id=softmax_0147 | scenario=video | input_shape=(3, 12, 257, 513) | dim=2 | dtype=float16 | approx_bytes=9492552 | tags=odd,temporal,video,video_token
+- case_id=softmax_0148 | scenario=video | input_shape=(1, 48, 400, 320) | dim=1 | dtype=bfloat16 | approx_bytes=12288000 | tags=hundred_multiple,model_common,temporal,video,video_token
+- case_id=softmax_0149 | scenario=video | input_shape=(1, 48, 400, 320) | dim=2 | dtype=float16 | approx_bytes=12288000 | tags=hundred_multiple,model_common,temporal,video,video_token
+- case_id=softmax_0150 | scenario=video | input_shape=(2, 60, 300, 640) | dim=1 | dtype=bfloat16 | approx_bytes=46080000 | tags=hundred_multiple,model_common,pow2,temporal,video,video_token
+- case_id=softmax_0151 | scenario=video | input_shape=(2, 60, 300, 640) | dim=2 | dtype=float16 | approx_bytes=46080000 | tags=hundred_multiple,model_common,pow2,temporal,video,video_token
+- case_id=softmax_0152 | scenario=video | input_shape=(4, 90, 225, 128) | dim=1 | dtype=bfloat16 | approx_bytes=20736000 | tags=odd,pow2,temporal,video,video_token
+- case_id=softmax_0153 | scenario=video | input_shape=(4, 90, 225, 128) | dim=2 | dtype=float16 | approx_bytes=20736000 | tags=odd,pow2,temporal,video,video_token
+- case_id=softmax_0154 | scenario=video | input_shape=(8, 120, 49, 1000) | dim=1 | dtype=bfloat16 | approx_bytes=94080000 | tags=hundred_multiple,odd,pow2,temporal,thousand_multiple,video,video_token
+- case_id=softmax_0155 | scenario=video | input_shape=(8, 120, 49, 1000) | dim=2 | dtype=float16 | approx_bytes=94080000 | tags=hundred_multiple,odd,pow2,temporal,thousand_multiple,video,video_token
+- case_id=softmax_0156 | scenario=audio | input_shape=(1, 128, 80) | dim=1 | dtype=bfloat16 | approx_bytes=20480 | tags=audio,model_common,pow2,sequence,spectrogram
+- case_id=softmax_0157 | scenario=audio | input_shape=(1, 128, 80) | dim=2 | dtype=float16 | approx_bytes=20480 | tags=audio,model_common,pow2,sequence,spectrogram
+- case_id=softmax_0158 | scenario=audio | input_shape=(4, 256, 128) | dim=1 | dtype=bfloat16 | approx_bytes=262144 | tags=audio,model_common,pow2,sequence,spectrogram
+- case_id=softmax_0159 | scenario=audio | input_shape=(4, 256, 128) | dim=2 | dtype=float16 | approx_bytes=262144 | tags=audio,model_common,pow2,sequence,spectrogram
+- case_id=softmax_0160 | scenario=audio | input_shape=(8, 512, 257) | dim=1 | dtype=bfloat16 | approx_bytes=2105344 | tags=audio,odd,pow2,sequence,spectrogram
+- case_id=softmax_0161 | scenario=audio | input_shape=(8, 512, 257) | dim=2 | dtype=float16 | approx_bytes=2105344 | tags=audio,odd,pow2,sequence,spectrogram
+- case_id=softmax_0162 | scenario=audio | input_shape=(16, 1024, 513) | dim=1 | dtype=bfloat16 | approx_bytes=16809984 | tags=audio,model_common,odd,pow2,sequence,spectrogram
+- case_id=softmax_0163 | scenario=audio | input_shape=(16, 1024, 513) | dim=2 | dtype=float16 | approx_bytes=16809984 | tags=audio,model_common,odd,pow2,sequence,spectrogram
+- case_id=softmax_0164 | scenario=audio | input_shape=(32, 3000, 80) | dim=1 | dtype=bfloat16 | approx_bytes=15360000 | tags=audio,hundred_multiple,model_common,pow2,sequence,spectrogram,thousand_multiple
+- case_id=softmax_0165 | scenario=audio | input_shape=(32, 3000, 80) | dim=2 | dtype=float16 | approx_bytes=15360000 | tags=audio,hundred_multiple,model_common,pow2,sequence,spectrogram,thousand_multiple
+- case_id=softmax_0166 | scenario=audio | input_shape=(2, 4095, 128) | dim=1 | dtype=bfloat16 | approx_bytes=2096640 | tags=audio,odd,pow2,sequence,spectrogram
+- case_id=softmax_0167 | scenario=audio | input_shape=(2, 4095, 128) | dim=2 | dtype=float16 | approx_bytes=2096640 | tags=audio,odd,pow2,sequence,spectrogram
+- case_id=softmax_0168 | scenario=audio | input_shape=(6, 1537, 257) | dim=1 | dtype=bfloat16 | approx_bytes=4740108 | tags=audio,odd,sequence,spectrogram
+- case_id=softmax_0169 | scenario=audio | input_shape=(6, 1537, 257) | dim=2 | dtype=float16 | approx_bytes=4740108 | tags=audio,odd,sequence,spectrogram
+- case_id=softmax_0170 | scenario=audio | input_shape=(8, 2048, 513) | dim=1 | dtype=bfloat16 | approx_bytes=16809984 | tags=audio,model_common,odd,pow2,sequence,spectrogram
+- case_id=softmax_0171 | scenario=audio | input_shape=(8, 2048, 513) | dim=2 | dtype=float16 | approx_bytes=16809984 | tags=audio,model_common,odd,pow2,sequence,spectrogram
+- case_id=softmax_0172 | scenario=audio | input_shape=(12, 1023, 1025) | dim=1 | dtype=bfloat16 | approx_bytes=25165800 | tags=audio,odd,sequence,spectrogram
+- case_id=softmax_0173 | scenario=audio | input_shape=(12, 1023, 1025) | dim=2 | dtype=float16 | approx_bytes=25165800 | tags=audio,odd,sequence,spectrogram
+- case_id=softmax_0174 | scenario=audio | input_shape=(3, 7000, 64) | dim=1 | dtype=bfloat16 | approx_bytes=2688000 | tags=audio,hundred_multiple,model_common,odd,pow2,sequence,spectrogram,thousand_multiple
+- case_id=softmax_0175 | scenario=audio | input_shape=(3, 7000, 64) | dim=2 | dtype=float16 | approx_bytes=2688000 | tags=audio,hundred_multiple,model_common,odd,pow2,sequence,spectrogram,thousand_multiple
+- case_id=softmax_0176 | scenario=nlp_non_llm | input_shape=(4, 128, 30522) | dim=1 | dtype=bfloat16 | approx_bytes=31254528 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0177 | scenario=nlp_non_llm | input_shape=(4, 128, 30522) | dim=2 | dtype=float16 | approx_bytes=31254528 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0178 | scenario=nlp_non_llm | input_shape=(8, 256, 4096) | dim=1 | dtype=bfloat16 | approx_bytes=16777216 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0179 | scenario=nlp_non_llm | input_shape=(8, 256, 4096) | dim=2 | dtype=float16 | approx_bytes=16777216 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0180 | scenario=nlp_non_llm | input_shape=(16, 512, 768) | dim=1 | dtype=bfloat16 | approx_bytes=12582912 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0181 | scenario=nlp_non_llm | input_shape=(16, 512, 768) | dim=2 | dtype=float16 | approx_bytes=12582912 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0182 | scenario=nlp_non_llm | input_shape=(32, 1000, 1000) | dim=1 | dtype=bfloat16 | approx_bytes=64000000 | tags=hundred_multiple,nlp_non_llm,pow2,sequence,thousand_multiple,token_classification
+- case_id=softmax_0183 | scenario=nlp_non_llm | input_shape=(32, 1000, 1000) | dim=2 | dtype=float16 | approx_bytes=64000000 | tags=hundred_multiple,nlp_non_llm,pow2,sequence,thousand_multiple,token_classification
+- case_id=softmax_0184 | scenario=nlp_non_llm | input_shape=(2, 2048, 1536) | dim=1 | dtype=bfloat16 | approx_bytes=12582912 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0185 | scenario=nlp_non_llm | input_shape=(2, 2048, 1536) | dim=2 | dtype=float16 | approx_bytes=12582912 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0186 | scenario=nlp_non_llm | input_shape=(6, 511, 127) | dim=1 | dtype=bfloat16 | approx_bytes=778764 | tags=nlp_non_llm,odd,sequence,token_classification
+- case_id=softmax_0187 | scenario=nlp_non_llm | input_shape=(6, 511, 127) | dim=2 | dtype=float16 | approx_bytes=778764 | tags=nlp_non_llm,odd,sequence,token_classification
+- case_id=softmax_0188 | scenario=nlp_non_llm | input_shape=(12, 1024, 320) | dim=1 | dtype=bfloat16 | approx_bytes=7864320 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0189 | scenario=nlp_non_llm | input_shape=(12, 1024, 320) | dim=2 | dtype=float16 | approx_bytes=7864320 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0190 | scenario=nlp_non_llm | input_shape=(3, 3000, 257) | dim=1 | dtype=bfloat16 | approx_bytes=4626000 | tags=hundred_multiple,nlp_non_llm,odd,sequence,thousand_multiple,token_classification
+- case_id=softmax_0191 | scenario=nlp_non_llm | input_shape=(3, 3000, 257) | dim=2 | dtype=float16 | approx_bytes=4626000 | tags=hundred_multiple,nlp_non_llm,odd,sequence,thousand_multiple,token_classification
+- case_id=softmax_0192 | scenario=nlp_non_llm | input_shape=(5, 4095, 63) | dim=1 | dtype=bfloat16 | approx_bytes=2579850 | tags=nlp_non_llm,odd,sequence,token_classification
+- case_id=softmax_0193 | scenario=nlp_non_llm | input_shape=(5, 4095, 63) | dim=2 | dtype=float16 | approx_bytes=2579850 | tags=nlp_non_llm,odd,sequence,token_classification
+- case_id=softmax_0194 | scenario=nlp_non_llm | input_shape=(1, 8192, 128) | dim=1 | dtype=bfloat16 | approx_bytes=2097152 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0195 | scenario=nlp_non_llm | input_shape=(1, 8192, 128) | dim=2 | dtype=float16 | approx_bytes=2097152 | tags=model_common,nlp_non_llm,pow2,sequence,token_classification
+- case_id=softmax_0196 | scenario=recsys_ads | input_shape=(64, 8, 1000) | dim=-1 | dtype=bfloat16 | approx_bytes=1024000 | tags=group_score,hundred_multiple,model_common,pow2,ranking,recsys_ads,thousand_multiple
+- case_id=softmax_0197 | scenario=recsys_ads | input_shape=(128, 4, 1200) | dim=-1 | dtype=float16 | approx_bytes=1228800 | tags=group_score,hundred_multiple,pow2,ranking,recsys_ads
+- case_id=softmax_0198 | scenario=recsys_ads | input_shape=(256, 16, 500) | dim=-1 | dtype=bfloat16 | approx_bytes=4096000 | tags=group_score,hundred_multiple,model_common,pow2,ranking,recsys_ads
+- case_id=softmax_0199 | scenario=recsys_ads | input_shape=(512, 2, 4096) | dim=-1 | dtype=float16 | approx_bytes=8388608 | tags=group_score,model_common,pow2,ranking,recsys_ads
+- case_id=softmax_0200 | scenario=recsys_ads | input_shape=(1024, 1, 1001) | dim=-1 | dtype=bfloat16 | approx_bytes=2050048 | tags=group_score,model_common,odd,pow2,ranking,recsys_ads
+- case_id=softmax_0201 | scenario=recsys_ads | input_shape=(2048, 8, 300) | dim=-1 | dtype=float16 | approx_bytes=9830400 | tags=group_score,hundred_multiple,model_common,pow2,ranking,recsys_ads
+- case_id=softmax_0202 | scenario=recsys_ads | input_shape=(3000, 4, 700) | dim=-1 | dtype=bfloat16 | approx_bytes=16800000 | tags=group_score,hundred_multiple,pow2,ranking,recsys_ads,thousand_multiple
+- case_id=softmax_0203 | scenario=recsys_ads | input_shape=(1200, 12, 255) | dim=-1 | dtype=float16 | approx_bytes=7344000 | tags=group_score,hundred_multiple,odd,ranking,recsys_ads
+- case_id=softmax_0204 | scenario=recsys_ads | input_shape=(4096, 3, 63) | dim=-1 | dtype=bfloat16 | approx_bytes=1548288 | tags=group_score,model_common,odd,pow2,ranking,recsys_ads
+- case_id=softmax_0205 | scenario=recsys_ads | input_shape=(8192, 5, 127) | dim=-1 | dtype=float16 | approx_bytes=10403840 | tags=group_score,model_common,odd,pow2,ranking,recsys_ads
+- case_id=softmax_0206 | scenario=llm_infer | input_shape=(1, 1, 511) | dim=-1 | dtype=float16 | approx_bytes=1022 | tags=boundary,llm_infer,odd
+- case_id=softmax_0207 | scenario=llm_train | input_shape=(2, 7, 513) | dim=-1 | dtype=bfloat16 | approx_bytes=14364 | tags=boundary,llm_train,odd,pow2
+- case_id=softmax_0208 | scenario=cnn | input_shape=(4, 15, 1023) | dim=2 | dtype=float32 | approx_bytes=245520 | tags=boundary,cnn,odd,pow2
+- case_id=softmax_0209 | scenario=video | input_shape=(8, 31, 1025) | dim=2 | dtype=float16 | approx_bytes=508400 | tags=boundary,odd,pow2,video
+- case_id=softmax_0210 | scenario=audio | input_shape=(1, 63, 1537) | dim=2 | dtype=bfloat16 | approx_bytes=193662 | tags=audio,boundary,odd
+- case_id=softmax_0211 | scenario=nlp_non_llm | input_shape=(2, 65, 4095) | dim=-1 | dtype=float16 | approx_bytes=1064700 | tags=boundary,nlp_non_llm,odd,pow2
+- case_id=softmax_0212 | scenario=recsys_ads | input_shape=(3, 127, 255) | dim=-1 | dtype=float32 | approx_bytes=388620 | tags=boundary,odd,recsys_ads
+- case_id=softmax_0213 | scenario=llm_infer | input_shape=(5, 257, 511) | dim=-1 | dtype=float16 | approx_bytes=1313270 | tags=boundary,llm_infer,odd
+- case_id=softmax_0214 | scenario=llm_train | input_shape=(7, 769, 63) | dim=-1 | dtype=bfloat16 | approx_bytes=678258 | tags=boundary,llm_train,odd
+- case_id=softmax_0215 | scenario=cnn | input_shape=(9, 1001, 127) | dim=1 | dtype=float16 | approx_bytes=2288286 | tags=boundary,cnn,odd
+- case_id=softmax_0216 | scenario=video | input_shape=(1, 3, 31, 31) | dim=3 | dtype=float32 | approx_bytes=11532 | tags=boundary,odd,video
+- case_id=softmax_0217 | scenario=audio | input_shape=(2, 5, 17, 513) | dim=3 | dtype=float16 | approx_bytes=174420 | tags=audio,boundary,odd,pow2
+- case_id=softmax_0218 | scenario=nlp_non_llm | input_shape=(4, 7, 9, 511) | dim=3 | dtype=bfloat16 | approx_bytes=257544 | tags=boundary,nlp_non_llm,odd,pow2
+- case_id=softmax_0219 | scenario=recsys_ads | input_shape=(6, 9, 1001) | dim=-1 | dtype=float16 | approx_bytes=108108 | tags=boundary,odd,recsys_ads
+- case_id=softmax_0220 | scenario=llm_infer | input_shape=(1, 13, 63, 63) | dim=-2 | dtype=float16 | approx_bytes=103194 | tags=attention,boundary,llm_infer,model_common,odd
+- case_id=softmax_0221 | scenario=llm_train | input_shape=(2, 17, 257) | dim=-1 | dtype=float32 | approx_bytes=34952 | tags=boundary,llm_train,odd,pow2
+- case_id=softmax_0222 | scenario=cnn | input_shape=(3, 19, 37, 37) | dim=1 | dtype=bfloat16 | approx_bytes=156066 | tags=boundary,cnn,odd
+- case_id=softmax_0223 | scenario=video | input_shape=(5, 21, 49, 257) | dim=2 | dtype=float16 | approx_bytes=2644530 | tags=boundary,odd,video
+- case_id=softmax_0224 | scenario=audio | input_shape=(7, 23, 257) | dim=1 | dtype=float32 | approx_bytes=165508 | tags=audio,boundary,odd
+- case_id=softmax_0225 | scenario=nlp_non_llm | input_shape=(9, 25, 1001) | dim=2 | dtype=float16 | approx_bytes=450450 | tags=boundary,nlp_non_llm,odd
+- case_id=softmax_0226 | scenario=llm_infer | input_shape=(4, 64, 8) | dim=-1 | dtype=float16 | approx_bytes=4096 | tags=llm_infer,model_common,pow2,tiny
+- case_id=softmax_0227 | scenario=llm_train | input_shape=(2, 32, 32) | dim=-1 | dtype=float32 | approx_bytes=8192 | tags=llm_train,pow2,tiny
+- case_id=softmax_0228 | scenario=cnn | input_shape=(1, 64, 16, 16) | dim=1 | dtype=float16 | approx_bytes=32768 | tags=cnn,model_common,pow2,tiny
+- case_id=softmax_0229 | scenario=video | input_shape=(1, 4, 16, 64) | dim=2 | dtype=bfloat16 | approx_bytes=8192 | tags=model_common,pow2,tiny,video
+- case_id=softmax_0230 | scenario=audio | input_shape=(8, 16, 16) | dim=1 | dtype=float16 | approx_bytes=4096 | tags=audio,pow2,tiny
+- case_id=softmax_0231 | scenario=llm_infer | input_shape=(1, 8, 2048, 2048) | dim=-1 | dtype=float16 | approx_bytes=67108864 | tags=llm_infer,model_common,pow2,xlarge
+- case_id=softmax_0232 | scenario=llm_train | input_shape=(2, 16, 2048, 2048) | dim=-1 | dtype=float16 | approx_bytes=268435456 | tags=llm_train,model_common,pow2,xlarge
+- case_id=softmax_0233 | scenario=cnn | input_shape=(8, 21, 1024, 1024) | dim=1 | dtype=float16 | approx_bytes=352321536 | tags=cnn,model_common,odd,pow2,xlarge
+- case_id=softmax_0234 | scenario=video | input_shape=(2, 128, 512, 512) | dim=1 | dtype=float16 | approx_bytes=134217728 | tags=pow2,video,xlarge
+- case_id=softmax_0235 | scenario=audio | input_shape=(32, 8192, 1025) | dim=2 | dtype=float16 | approx_bytes=537395200 | tags=audio,model_common,odd,pow2,xlarge
+- case_id=softmax_0236 | scenario=nlp_non_llm | input_shape=(4, 4096, 32000) | dim=-1 | dtype=float16 | approx_bytes=1048576000 | tags=hundred_multiple,model_common,nlp_non_llm,pow2,thousand_multiple,xlarge
+- case_id=softmax_0237 | scenario=recsys_ads | input_shape=(8192, 16, 4096) | dim=-1 | dtype=float16 | approx_bytes=1073741824 | tags=model_common,pow2,recsys_ads,xlarge
+- case_id=softmax_0238 | scenario=llm_infer | input_shape=(1, 4, 4096, 4096) | dim=-1 | dtype=float16 | approx_bytes=134217728 | tags=llm_infer,model_common,pow2,xlarge
+- case_id=softmax_0239 | scenario=llm_train | input_shape=(1, 2048, 64000) | dim=-1 | dtype=bfloat16 | approx_bytes=262144000 | tags=hundred_multiple,llm_train,model_common,pow2,thousand_multiple,xlarge
+- case_id=softmax_0240 | scenario=cnn | input_shape=(2, 1000, 512, 512) | dim=1 | dtype=float16 | approx_bytes=1048576000 | tags=cnn,hundred_multiple,pow2,thousand_multiple,xlarge
+- case_id=softmax_0241 | scenario=llm_infer | input_shape=(1, 32, 2048, 2048) | dim=-1 | dtype=bfloat16 | approx_bytes=268435456 | tags=attention,canonical,llm_infer,mistral_7b,model_common,pow2
+- case_id=softmax_0242 | scenario=llm_infer | input_shape=(1, 64, 4096, 4096) | dim=-1 | dtype=float16 | approx_bytes=2147483648 | tags=attention,canonical,gqa,llama2_70b,llm_infer,model_common,pow2
+- case_id=softmax_0243 | scenario=llm_infer | input_shape=(1, 32, 8192, 8192) | dim=-1 | dtype=bfloat16 | approx_bytes=4294967296 | tags=attention,canonical,gqa,llama3_8b,llm_infer,long_context,model_common,pow2
+- case_id=softmax_0244 | scenario=llm_train | input_shape=(1, 2048, 152064) | dim=-1 | dtype=bfloat16 | approx_bytes=622854144 | tags=canonical,deepseek_r1_distill,llm_train,logits,model_common,pow2,qwen2_5_7b
+- case_id=softmax_0245 | scenario=llm_infer | input_shape=(1, 8192, 128256) | dim=-1 | dtype=bfloat16 | approx_bytes=2101346304 | tags=canonical,llama3_8b,llm_infer,logits,long_context,model_common,pow2
+- case_id=softmax_0246 | scenario=llm_infer | input_shape=(1, 2048, 151936) | dim=-1 | dtype=bfloat16 | approx_bytes=622329856 | tags=canonical,llm_infer,logits,model_common,pow2,qwen3_30b_a3b
+- case_id=softmax_0247 | scenario=nlp_non_llm | input_shape=(1, 12, 512, 512) | dim=-1 | dtype=float32 | approx_bytes=12582912 | tags=attention,bert_base,canonical,nlp_non_llm,pow2
+- case_id=softmax_0248 | scenario=recsys_ads | input_shape=(8192, 2, 8) | dim=-1 | dtype=float32 | approx_bytes=524288 | tags=canonical,expert_gate,mmoe_default,model_common,pow2,recsys_ads
+- case_id=softmax_0249 | scenario=recsys_ads | input_shape=(10000, 2, 39, 39) | dim=-1 | dtype=float32 | approx_bytes=121680000 | tags=autoint_default,canonical,criteo_39_fields,hundred_multiple,odd,pow2,recsys_ads,self_attention,thousand_multiple
+- case_id=softmax_0250 | scenario=recsys_ads | input_shape=(128, 5) | dim=-1 | dtype=float32 | approx_bytes=2560 | tags=attention_softmax,canonical,dien_test,odd,pow2,recsys_ads,tiny_seq
+- case_id=softmax_0251 | scenario=recsys_ads | input_shape=(128, 4, 6, 6) | dim=-1 | dtype=float32 | approx_bytes=73728 | tags=bst_test,canonical,pow2,recsys_ads,self_attention,tiny_seq
+- case_id=softmax_0252 | scenario=nlp_non_llm | input_shape=(1, 12, 64, 64) | dim=-1 | dtype=float32 | approx_bytes=196608 | tags=attention,canonical,model_common,nlp_non_llm,pow2,siglip_base_patch16_224_text
+- case_id=softmax_0253 | scenario=nlp_non_llm | input_shape=(1, 8, 77, 77) | dim=-1 | dtype=float32 | approx_bytes=189728 | tags=attention,canonical,clip_vit_b32_text,model_common,nlp_non_llm,odd,pow2
+- case_id=softmax_0254 | scenario=cnn | input_shape=(1, 12, 196, 196) | dim=-1 | dtype=float32 | approx_bytes=1843968 | tags=attention,canonical,cnn,siglip_base_patch16_224_vision
+- case_id=softmax_0255 | scenario=cnn | input_shape=(1, 12, 197, 197) | dim=-1 | dtype=float32 | approx_bytes=1862832 | tags=attention,canonical,cnn,model_common,odd,vit_base_patch16_224
+- case_id=softmax_0256 | scenario=cnn | input_shape=(1, 12, 50, 50) | dim=-1 | dtype=float32 | approx_bytes=120000 | tags=attention,canonical,clip_vit_b32_vision,cnn,model_common
+- case_id=softmax_0257 | scenario=cnn | input_shape=(1, 8, 100, 100) | dim=-1 | dtype=float32 | approx_bytes=320000 | tags=canonical,cnn,detr_resnet_50,hundred_multiple,mask2former_swin_base,model_common,pow2,query_attention
+- case_id=softmax_0258 | scenario=cnn | input_shape=(1, 8, 300, 300) | dim=-1 | dtype=float32 | approx_bytes=2880000 | tags=canonical,cnn,decoder_attention,hundred_multiple,model_common,pow2,rtdetr_v2_r50vd
+- case_id=softmax_0259 | scenario=cnn | input_shape=(1, 8, 900, 900) | dim=-1 | dtype=float32 | approx_bytes=25920000 | tags=canonical,cnn,grounding_dino_base,hundred_multiple,pow2,query_attention
+- case_id=softmax_0260 | scenario=cnn | input_shape=(1, 8, 150, 150) | dim=-1 | dtype=float32 | approx_bytes=720000 | tags=canonical,cnn,oneformer_ade20k_swin_tiny,pow2,query_attention
+- case_id=softmax_0261 | scenario=cnn | input_shape=(1, 6, 1828, 1828) | dim=-1 | dtype=float32 | approx_bytes=80198016 | tags=canonical,cnn,full_sequence_attention,model_common,yolos_small
+- case_id=softmax_0262 | scenario=cnn | input_shape=(1, 16, 577, 577) | dim=-1 | dtype=float32 | approx_bytes=21307456 | tags=attention,canonical,clip_vit_l14_336,cnn,model_common,odd,pow2
+- case_id=softmax_0263 | scenario=cnn | input_shape=(1, 16, 4096, 4096) | dim=-1 | dtype=float16 | approx_bytes=536870912 | tags=attention,canonical,cnn,model_common,pow2,sam_vit_huge
+- case_id=softmax_0264 | scenario=cnn | input_shape=(1, 24, 4096, 4096) | dim=-1 | dtype=float16 | approx_bytes=805306368 | tags=canonical,cnn,latent_attention,model_common,pow2,stable_diffusion_3_medium
+- case_id=softmax_0265 | scenario=cnn | input_shape=(1, 24, 4096, 77) | dim=-1 | dtype=float16 | approx_bytes=15138816 | tags=canonical,clip_cross_attention,cnn,model_common,odd,pow2,stable_diffusion_3_medium
+- case_id=softmax_0266 | scenario=cnn | input_shape=(1, 24, 4096, 256) | dim=-1 | dtype=float16 | approx_bytes=50331648 | tags=canonical,cnn,model_common,pow2,stable_diffusion_3_medium,t5_cross_attention
+- case_id=softmax_0267 | scenario=cnn | input_shape=(2, 40, 4096, 77) | dim=-1 | dtype=float16 | approx_bytes=50462720 | tags=canonical,cnn,cross_attention,model_common,odd,pow2,stable_diffusion_v1_5
+- case_id=softmax_0268 | scenario=cnn | input_shape=(2, 64, 1024, 77) | dim=-1 | dtype=float16 | approx_bytes=20185088 | tags=canonical,cnn,cross_attention,model_common,odd,pow2,sdxl_base
+- case_id=softmax_0269 | scenario=cnn | input_shape=(1, 12, 256, 256) | dim=-1 | dtype=float32 | approx_bytes=3145728 | tags=canonical,cnn,model_common,pow2,siglip2_base_patch16_224,vision_attention
+- case_id=softmax_0270 | scenario=video | input_shape=(8, 12, 196, 196) | dim=-1 | dtype=float16 | approx_bytes=7375872 | tags=canonical,pow2,spatial_attention,timesformer_base,video
+- case_id=softmax_0271 | scenario=video | input_shape=(1, 12, 1568, 1568) | dim=-1 | dtype=float32 | approx_bytes=118013952 | tags=canonical,spatiotemporal_attention,video,videomae_base_kinetics400
+- case_id=softmax_0272 | scenario=audio | input_shape=(4, 448, 51866) | dim=-1 | dtype=float16 | approx_bytes=185887744 | tags=audio,canonical,decoder_logits,model_common,pow2,whisper_large_v3
+- case_id=softmax_0273 | scenario=llm_infer | input_shape=(4096, 8) | dim=-1 | dtype=float32 | approx_bytes=131072 | tags=canonical,llm_infer,mixtral_8x7b,model_common,pow2,router
+- case_id=softmax_0274 | scenario=llm_infer | input_shape=(4096, 128) | dim=-1 | dtype=bfloat16 | approx_bytes=1048576 | tags=canonical,llm_infer,model_common,pow2,qwen3_30b_a3b,router
